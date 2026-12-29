@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite the comparison by Taza Research and include Source: MeteoSwiss. Consult NOTICE.md for the separate Copernicus WorldDEM-30 notices required for the relief maps and profile."
+title: "Daily winter sunshine at Lucerne and Pilatus, Switzerland, 2016/17 to 2025/26"
+type: dataset
+authors:
+  - name: "Taza Research"
+    website: "https://taza.ae/research/"
+version: "1.0.0"
+date-released: 2026-12-29
+url: "https://taza.ae/research/satellite/lucerne-pilatus-sunshine/"
+repository-code: "https://github.com/taza-ae/lucerne-pilatus-sunshine"
+abstract: "Two MeteoSwiss stations 7.4 km apart recorded 902 pairs of winter observations. On 327 dates Lucerne reported zero sunshine minutes. Pilatus recorded at least six hours on 118 of those dates and zero on 150. This archive includes selected source records, daily comparisons, an interactive study and checks for 560 choices of period, station and thresholds. A separate Copernicus digital surface model provides geographic context."
+license-url: "https://github.com/taza-ae/lucerne-pilatus-sunshine/blob/v1.0.0/LICENSE"
+keywords: ["Switzerland", "Lucerne", "Luzern", "Pilatus", "sunshine duration", "SwissMetNet", "MeteoSwiss", "winter", "daily observations", "Copernicus DEM", "Taza Research"]

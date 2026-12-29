@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@@title@@ | Taza Research</title><meta name="description" content="@@dek@@">
+<link rel="canonical" href="@@url@@">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Taza Research"><meta property="og:title" content="@@title@@">
+<meta property="og:description" content="@@dek@@"><meta property="og:url" content="@@url@@"><meta property="og:image" content="@@url@@main.png">
+<meta property="og:image:width" content="2400"><meta property="og:image:height" content="2400">
+<meta property="og:image:alt" content="@@alt@@"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">@@schema@@</script>
+<style>
+[hidden]{display:none!important}*{box-sizing:border-box}html{--ink:#0e2a33;--green:#00776f;--pale:#edf4f2;--muted:#46616b;--rust:#b84018;--line:#ccdcda;--lime:#d5f5e8}
+body{margin:auto;font:18px/1.55 "Helvetica Neue",Arial,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+a{color:#056960;text-underline-offset:4px}a:hover{color:var(--rust)}:focus-visible{outline:3px solid #3747A4;outline-offset:4px}p,h1,h2,h3{margin:0}
+header{background:var(--ink)}header svg{display:block;width:100%;height:auto}header a{display:block;max-width:1200px;margin:auto}
+main,footer{max-width:1200px;margin:auto;padding-inline:min(4.1%,48px)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:9px 25px;padding:17px 0;border-bottom:1px solid var(--line);flex-wrap:wrap;font-size:16px}
+nav a{text-decoration:none}nav a:first-child{font-weight:670}.links{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.hero{padding:36px 0 28px}.tag{text-transform:uppercase;letter-spacing:.11em;font-size:14px;font-weight:730;color:var(--rust)}
+h1{font-size:clamp(34px,5.45vw,68px);max-width:1050px;line-height:1.02;letter-spacing:-.045em;text-wrap:balance;margin:14px 0 18px}
+.hero p{max-width:950px;text-wrap:pretty;color:var(--muted);font-size:clamp(20px,2.25vw,26px);line-height:1.35}
+h2{font-size:clamp(26px,3.2vw,38px);line-height:1.11;letter-spacing:-.035em;text-wrap:balance;margin:29px 0 15px}
+h3{font-size:23px;line-height:1.2;letter-spacing:-.022em}small,.note,footer,figcaption{font-size:15px;line-height:1.45;color:var(--muted)}
+#lab{padding:23px 0 18px;border-block:1px solid var(--line)}
+button,a.action{border:1px solid #9fbcb6;background:white;color:#10443e;font-size:16px;font-weight:640;cursor:pointer;text-decoration:none;padding:10px 14px;border-radius:8px;line-height:1.25;font-family:inherit}
+button:hover,a.action:hover{background:var(--pale);color:var(--ink)}button[aria-pressed=true],.primary{background:var(--ink);border-color:var(--ink);color:white}
+:root{--blue:#215da0;--sky:#e8f2fc;--sand:#fcebdd;--grey:#ecf0f1}
+.skip{position:absolute;top:-10em;background:white;color:var(--ink);padding:12px}.skip:focus{top:0}
+.flex,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;justify-content:space-between}.actions{justify-content:start}
+#lab h2{margin:0}.intro{color:var(--muted);margin:10px 0 16px}
+select{display:block;color:var(--ink);background:white;border:1px solid #9fbcb6;padding:8px;border-radius:8px;min-height:44px;width:100%;font:640 17px/1.2 "Helvetica Neue",Arial,sans-serif;margin-top:4px}
+label{min-width:0;color:var(--muted);font-size:15px;font-weight:630}
+.filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;gap:15px;padding:18px;border-radius:14px;background:var(--pale)}
+.box h3{margin-bottom:12px;font-size:24px}table{width:100%;border-collapse:collapse;font-size:17px}
+td,th{padding:8px 3px;border-bottom:1px solid var(--line);text-align:right}th{font-size:15px;font-weight:640;color:var(--muted)}
+th:first-child,td:first-child{text-align:left}td{font-weight:660}.box .note{margin:14px 0 0}
+#covercredit{margin-top:15px}
+figure{margin:0}figure img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--line)}figcaption{padding:11px 0}
+ul{margin:10px 0;padding-inline-start:22px}li{margin-block:6px}section[id]{scroll-margin-top:12px}
+main{overflow-wrap:anywhere}button:disabled{opacity:.55;cursor:default}
+button,a{touch-action:manipulation}
+article{margin-bottom:32px}
+section[id],div[id]{scroll-margin-top:15px}
+p+p{margin-top:12px}
+nav .links{column-gap:22px}
+#langs{display:flex;align-items:center;background:var(--pale);padding:3px;border-radius:8px}
+#langs a{font-size:14px;padding:6px 11px;color:var(--ink);font-weight:650;line-height:1.2}
+#langs a[aria-current]{border-radius:6px;background:var(--green);color:white}
+.stats,.columns,.maplayout,.duo,.triplet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.maplayout{grid-template-columns:1.04fr 1fr;gap:28px;align-items:center}
+.stats{gap:12px;align-items:stretch}.stats>div{display:flex;gap:6px 8px;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:14px 20px;background:var(--pale);border-radius:13px}
+.stats>div:last-child{background:#fff2d8}
+.stats strong{display:block;white-space:nowrap;font-size:clamp(26px,3vw,38px);color:var(--green);letter-spacing:-.04em;line-height:1.25}
+.stats b{font-size:clamp(17px,2vw,23px);line-height:1.2}.stats small{font-weight:560;display:block;margin-top:3px}
+.stats>div:last-child strong{color:var(--rust)}
+#bars{display:grid;grid-template-columns:repeat(11,1fr);gap:3px;margin:13px 0 9px}
+.pair{display:block;text-decoration:none;font-size:16px;text-align:center;border-radius:7px;color:var(--ink);padding:6px 1px}
+.pillars{height:175px;display:flex;align-items:flex-end;justify-content:center;gap:7%;border-bottom:1px solid #b9ceca;margin:4px 0 7px}
+.pillars i{position:relative;display:block;width:34%;max-width:36px;border-radius:4px 4px 0 0;background:var(--green);color:var(--green);min-height:2px}
+.pillars i+i{background:var(--rust);color:var(--rust)}
+.pillars b{position:absolute;white-space:nowrap;bottom:100%;left:50%;transform:translateX(-50%);font:700 14px/1.6 "Helvetica Neue",Arial,sans-serif}
+.span6{background:#fff8eb}
+.pair:hover,.pair:focus-visible{background:#def3ec}
+.legend{margin:24px 0 12px;display:flex;align-items:center;gap:6px 20px;flex-wrap:wrap;font-weight:620;color:var(--muted);font-size:15px}
+.legend i{width:12px;height:12px;display:inline-block;border-radius:3px;margin-right:5px;background:var(--green)}
+.legend i.pil{background:var(--rust)}.legend i.hl{background:#fff1d5;outline:1px solid #dab87c}
+.legend span:first-child{margin-right:auto}
+.breath{padding:18px 0 25px;margin:20px 0;border-block:1px solid var(--line)}
+.breath h2,.columns h2{margin-top:8px}
+.columns{gap:34px;padding-block:13px}
+p.measure{max-width:925px}
+details{margin-top:12px}summary{cursor:pointer;font-weight:650;color:var(--green)}
+details table{max-width:650px}
+.triplet{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:stretch}
+.triplet>div{border:1px solid var(--line);border-radius:10px;padding:13px 16px;font-weight:620;font-size:17px;line-height:1.3}
+.triplet>div:last-child{background:#fff5e3;border-color:#eed6a9}
+.triplet strong{display:block;font-size:clamp(29px,3vw,44px);letter-spacing:-.045em;margin-top:3px}
+.triplet small{display:block}
+#stack{display:flex;overflow:hidden;border-radius:4px;margin:8px 0 11px;height:12px}
+#stack i:nth-child(1){background:var(--ink)}
+#stack i:nth-child(2){background:#69b7ae}
+#stack i:nth-child(3){background:#ed9635}
+#by-day{margin:24px 0 7px;padding:22px 0;border-block:1px solid var(--line)}
+#listbar{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0;align-items:end}
+#listbar label{flex:1 1 200px;max-width:390px}
+#listbar .actions{flex-wrap:nowrap}
+#listbar button{height:45px}
+#line{margin:12px 0 0}
+#dayResult .stats>div{padding:13px}
+#noMatch,#run{margin-top:12px;font-weight:580}
+#numbers{font-size:21px;line-height:1.35;font-weight:660;margin:19px 0 14px}
+.mapframe{position:relative}
+.mapframe>svg{display:block;width:100%;height:auto;border-radius:11px}
+#maplabel{display:flex;gap:14px;justify-content:space-between;align-items:start;font-size:15px;font-weight:625;margin-top:9px}
+#maplabel i{display:block;margin-top:8px;height:12px;border-radius:10px;flex:auto;background:@@colour@@}
+#profile{width:100%;height:165px;display:block;overflow:visible;cursor:crosshair}
+#profilebox{margin-top:17px;margin-left:49px;margin-right:8px;position:relative;border-bottom:1px solid #96b4ad}
+#profilebox .ticks{white-space:nowrap;position:absolute;right:calc(100% + 8px);font-size:13px;line-height:1;color:var(--muted);transform:translateY(-50%)}
+#track{margin:6px 0 3px 41px;width:calc(100% - 41px);height:31px;accent-color:var(--rust);cursor:pointer}
+#profiletext{padding:12px 15px;display:grid;grid-template-columns:1fr 1fr;gap:8px;border-radius:10px;background:var(--pale);font-size:15px;font-weight:590}
+#profiletext strong{font-size:26px;display:block;letter-spacing:-.035em}
+#relief .note{margin:10px 0}
+#covercredit{padding:14px 17px;border:1px solid var(--line);border-radius:10px;font-size:15px;line-height:1.5;margin-top:14px;color:var(--muted)}
+#charts{border-top:1px solid var(--line)}
+#charts h3{margin:0 0 13px}
+figcaption{max-width:920px}
+#reuse,#methods{border-top:1px solid var(--line);margin:18px 0 12px;padding-top:18px}
+#reuse h2,#reuse h3,#methods h2{margin-top:6px}
+#reuse a,#methods a{overflow-wrap:anywhere}
+.credit{padding:18px 21px;border-radius:12px;background:var(--pale);margin:12px 0}
+footer{padding:8px min(4.1%,48px) 28px}
+@media(max-width:900px){
+.filters{gap:10px;padding:12px}.maplayout,.columns{grid-template-columns:1fr;gap:20px}.mapframe{max-width:610px;width:100%;justify-self:center}
+.stats{gap:9px}.stats>div{padding:13px 15px}.pillars b{font-size:13px}
+#charts .columns{grid-template-columns:1fr 1fr;gap:15px}
+nav .links{order:3;flex-basis:100%;justify-content:space-between;font-size:14px}
+}
+@media(max-width:760px){
+.filters{grid-template-columns:1fr 1fr}.hero{padding:22px 0}.hero p{font-size:19px}body{font-size:17px}
+#charts .columns{grid-template-columns:1fr;gap:27px}
+#listbar .actions{flex-wrap:wrap}#listbar button{height:auto;min-height:44px}
+.triplet{gap:6px}.triplet>div{font-size:15px;padding:9px}
+nav{font-size:15px;gap:12px;padding:12px 0} nav .links{justify-content:flex-start;column-gap:16px}nav .links a{font-size:14px}
+#bars{gap:2px}.pillars{height:148px;gap:8%}.pillars b{font-size:11px}
+.legend{gap:6px 13px;font-size:14px}.legend span:first-child{flex-basis:100%}
+.stats b{font-size:19px}.stats strong{flex-basis:100%}
+}
+@media(max-width:700px){header a{display:block;overflow:hidden}header svg.taza-mast{width:161%;max-width:none}header [data-mast=label]{display:none}}
+@media(max-width:625px){
+.pillars b{display:none}.pair{font-size:14px}.pillars{height:115px}
+.stats strong{font-size:clamp(20px,5.6vw,29px)}.stats b{font-size:17px}.stats>div{padding:11px}.stats small,.triplet small{font-size:14px}
+#numbers{font-size:18px}.triplet>div{font-size:14px;display:flex;flex-direction:column}.triplet strong{margin-top:auto}
+#dayResult .stats>div{padding:11px}.stats small{font-weight:510}.triplet strong{font-size:29px}
+#listbar label{max-width:none}
+#profiletext strong{font-size:23px}
+#langs a{font-size:13px}
+}
+@media(max-width:480px){nav .links{display:grid;grid-template-columns:1fr 1fr;gap:5px}}
+@media(max-width:398px){
+#langs a{padding:7px 8px}.filters{padding:10px;gap:8px}.filters select{font-size:16px;padding-inline:6px}.tag{font-size:12px;letter-spacing:.07em}
+.stats b{font-size:16px}.triplet>div{padding:8px 6px}.stats strong{font-size:20px}
+#listbar button{padding-inline:10px;font-size:15px}#covercredit,.credit{padding:11px}
+}
+@media print{.skip,nav,button,.action,#track,#listbar,.filters{display:none!important}figure,.maplayout,#bars{break-inside:avoid}a{color:inherit}}
+.sr{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+html:not(.enabled) .interactive,html:not(.enabled) #langs{display:none!important}
+html:not(.enabled) .pair{pointer-events:none}
+.columns p+p{margin-top:0}.columns h3+p{margin-top:10px}.columns>div p+p{margin-top:12px}
+</style>
+
+</head>
+<body id="top">
+<a class="skip" href="#main">@@t:skip@@</a>
+<header><a href="https://taza.ae/research/">@@mast@@</a></header>
+<main id="main">
+<nav>
+<a href="https://taza.ae/research/satellite/">← @@t:home@@</a>
+<div class="links"><a href="#compare">@@t:compare@@</a> <a href="#relief">@@t:mapSection@@</a> <a href="#methods">@@t:methods@@</a> <a href="#charts">@@t:files@@</a></div>
+<div id="langs"><a href="?lang=en" lang="en" aria-label="English" aria-current="page">EN</a><a href="?lang=de" lang="de" aria-label="Deutsch">DE</a><a href="?lang=fr" lang="fr" aria-label="Français">FR</a></div>
+</nav>
+<div class="hero"><div class="tag">@@t:series@@</div><h1>@@t:title@@</h1><p>@@t:dek@@</p></div>
+<article>
+<div class="stats">
+<div><b>@@t:luz@@<small>454 m</small></b><strong>0 min</strong></div>
+<div><b>@@t:pil@@<small>2 105 m</small></b><strong>44 h 44 min</strong></div>
+</div>
+<figure>
+<div class="legend"><span>@@t:units@@ · @@t:dec@@</span><span><i></i>@@t:luz@@</span><span><i class="pil"></i>@@t:pil@@</span><span><i class="hl"></i>@@t:episode@@</span></div>
+<div id="bars">@@bars@@</div>
+<figcaption>@@t:caption@@ <span class="interactive">@@t:select@@</span></figcaption>
+<details id="daily"><summary>@@t:table@@</summary><table>
+<thead><tr><th scope="col">@@t:date@@</th><th scope="col">@@t:luz@@</th><th scope="col">@@t:pil@@</th></tr></thead>
+<tbody>@@table@@</tbody></table></details>
+</figure>
+<div class="columns"><p>@@t:intro@@</p><p>@@t:streak@@</p></div>
+<section class="breath" id="compare">
+<h2>@@t:fork@@</h2>
+<p class="measure">@@t:zeros@@</p>
+<div class="interactive">
+<div class="flex" style="margin:24px 0 10px"><h3>@@t:compare@@</h3><button id="reset">@@t:reset@@</button></div>
+<div class="filters">@@filters@@</div>
+<div id="selection" aria-live="polite" aria-atomic="true">
+<p id="numbers"></p>
+<div class="triplet">
+<div>@@t:zero@@<strong id="none"></strong><small id="zeroPct"></small></div>
+<div>@@t:middle@@<strong id="middle"></strong><small id="middlePct"></small></div>
+<div><span id="hl"></span><strong id="yes"></strong><small id="yesPct"></small></div>
+</div>
+<div id="stack" aria-hidden="true"><i></i><i></i><i></i></div>
+<p id="run"></p>
+</div>
+<p class="note">@@t:methodNote@@</p>
+<div id="by-day" tabindex="-1"><h3>@@t:byDay@@</h3>
+<p class="note">@@t:slice@@</p>
+<div id="listbar">
+<label>@@t:show@@<select id="subset"><option value="both" data-t="both">Both conditions</option><option value="one" data-t="one">First condition</option><option value="any" data-t="any">All dates in period</option></select></label>
+<label>@@t:date@@<select id="date"></select></label>
+<div class="actions"><button id="prev">← @@t:prev@@</button><button id="next">@@t:next@@ →</button></div>
+</div>
+<p id="noMatch" hidden>@@t:empty@@</p>
+<div id="dayResult" aria-live="polite">
+<div class="stats">
+<div><b>@@t:luz@@<small id="luzShare"></small></b><strong id="luzTime"></strong></div>
+<div><b>@@t:pil@@<small id="pilShare"></small></b><strong id="pilTime"></strong></div>
+</div>
+<p id="line"><span>@@t:gap@@</span> <strong id="diff"></strong></p>
+<p class="note">@@t:rel@@ · SwissMetNet</p>
+</div>
+<div class="links" style="margin-top:12px"><button id="download">@@t:dl@@ ↓</button><span id="howmany" class="note"></span><a id="direct" target="_blank" rel="noopener" href="#compare" style="font-size:16px;margin-left:auto">@@t:direct@@ ↗</a></div>
+<p style="margin-top:8px" class="note">@@t:directNote@@</p>
+</div>
+</div>
+<div class="columns"><p>@@t:reverse@@</p><p>@@t:robust@@</p></div>
+</section>
+<h2>@@t:whyMinutes@@</h2>
+<p class="measure">@@t:rounding@@</p>
+<p class="measure">@@t:limits@@</p>
+<section class="breath" id="relief">
+<div class="tag">@@t:mapSection@@ · Copernicus GLO-30</div>
+<h2>@@t:mapTitle@@</h2>
+<p class="measure">@@t:mapIntro@@</p>
+<div class="maplayout" style="margin-top:22px">
+<div class="mapframe">
+<svg viewBox="0 0 720 @@surfaceHeight@@" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="@@mapAlt@@" id="terrain">
+<image href="@@image@@" width="720" height="@@surfaceHeight@@" preserveAspectRatio="none"/>
+<path d="M@@x@@ @@y@@L@@ex@@ @@ey@@" stroke="#fff" stroke-width="7"/>
+<path d="M@@x@@ @@y@@L@@ex@@ @@ey@@" stroke="#0e2a33" stroke-width="3"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" font-size="25" font-weight="700" fill="#0e2a33">
+<g transform="translate(@@x@@ @@y@@)"><rect x="19" y="-25" rx="9" width="148" height="50" fill="white"/><text x="32" y="9" data-t="luz">Lucerne</text><circle r="14" fill="#00776f" stroke="white" stroke-width="4"/></g>
+<g transform="translate(@@ex@@ @@ey@@)"><rect x="19" y="-25" rx="9" width="130" height="50" fill="white"/><text x="32" y="9" data-t="pil">Pilatus</text><circle r="14" fill="#b84018" stroke="white" stroke-width="4"/></g>
+<g transform="translate(22 22)"><rect width="53" height="75" rx="8" fill="white"/><text x="17" y="32">N</text><path d="M26 38L13 65L26 59L39 65Z"/></g>
+<g transform="translate(25 611)"><rect width="132" height="67" fill="white" rx="8"/><text x="40" y="32">2 km</text><path d="M17 42v13m0 -6h@@scale@@m0 -7v13" fill="none" stroke="#0e2a33" stroke-width="3"/></g>
+</g>
+<g id="marker" class="interactive"><circle r="14" fill="white" stroke="#0e2a33" stroke-width="3"/><circle r="9" fill="#efac28"/></g>
+</svg>
+<div id="maplabel">425 m <i aria-hidden="true"></i>2 130 m</div>
+</div>
+<div>
+<h3>@@t:elevation@@</h3>
+<div class="legend"><b><i></i>@@t:luz@@ · 454 m</b><b><i class="pil"></i>@@t:pil@@ · 2 105 m</b></div>
+<div id="profilebox">
+<span class="ticks" style="top:16.3636%">2 000</span>
+<span class="ticks" style="top:42.5000%">1 500</span>
+<span class="ticks" style="top:68.6364%">1 000</span>
+<span class="ticks" style="top:94.7727%">500 m</span>
+<svg id="profile" viewBox="0 0 1000 220" preserveAspectRatio="none" role="img" aria-label="@@mapAlt@@" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 36H1000M0 93.5H1000M0 151H1000M0 208.5H1000" fill="none" stroke="#b9cdc9" stroke-width="1" vector-effect="non-scaling-stroke"/>
+<polygon points="0,220 @@profile@@ 1000,220" fill="#ddece6"/>
+<polyline points="@@profile@@" stroke="#00776f" fill="none" stroke-width="3" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+<path class="interactive" id="pin" d="M500 0V220" stroke="#b84018" stroke-width="2" vector-effect="non-scaling-stroke"/>
+</svg>
+</div>
+<div class="interactive">
+<label for="track" class="sr">@@t:line@@</label>
+<input type="range" id="track" min="0" max="250" step="1" value="125">
+<div id="profiletext" aria-live="polite"><div>@@t:line@@<strong id="distance"></strong></div><div>@@t:height@@<strong id="elevation"></strong></div></div>
+<p class="note">@@t:profile@@</p>
+</div>
+<p class="note">@@t:profileNote@@</p>
+</div>
+</div>
+<div class="columns"><div><h3>@@t:gridTitle@@</h3><p>@@t:gridText@@</p></div><p>@@t:mapLimits@@</p></div>
+<div id="covercredit"><p>@@t:mapRights@@ <a href="@@esa@@">@@t:licence@@ · art. 6</a></p>
+<p lang="en">@@credit@@</p><p lang="en">@@notice@@</p></div>
+</section>
+<section id="charts">
+<h2>@@t:graphic@@</h2>
+<p class="note">@@t:selectedOnly@@</p>
+<div class="columns">
+<figure><h3>@@t:chart@@</h3><a id="photo" href="main.png"><img id="mainGraphic" alt="@@alt@@" loading="lazy" width="2400" height="2400" src="main.png"></a>
+<figcaption>@@t:caption@@</figcaption>
+<div class="links"><a class="action" lang="en" download href="main.png">PNG · EN ↓</a><a class="action" lang="de" download href="main-de.png">PNG · DE ↓</a><a class="action" lang="fr" download href="main-fr.png">PNG · FR ↓</a><a href="main.svg">SVG · EN</a></div>
+</figure>
+<figure><h3>@@t:mapSection@@</h3><a href="relief.png"><img id="mapGraphic" alt="@@mapAlt@@" loading="lazy" width="2400" height="2400" src="relief.png"></a>
+<figcaption><a href="#covercredit">@@t:licence@@</a> · Copernicus WorldDEM-30</figcaption>
+<div class="links"><a class="action" lang="en" href="relief.png" download>PNG · EN ↓</a><a href="relief.svg">SVG · EN</a></div></figure>
+</div>
+</section>
+<section id="methods"><div class="columns">
+<div><h2>@@t:methodTitle@@</h2>
+<p>@@t:method@@</p><p>@@t:timing@@</p><p>@@t:methodMap@@</p></div>
+<div id="files"><h2>@@t:howToRead@@</h2>
+<div class="links"><a class="action" download href="days.csv">@@t:dailyFile@@ · CSV ↓</a><a class="action" download href="winters.csv">@@t:winterFile@@ · CSV ↓</a></div>
+<p style="margin-top:16px">@@t:csv@@</p>
+<p class="note">@@t:dataRules@@</p></div>
+</div></section>
+<section id="reuse"><div class="columns">
+<div><h2>@@t:credit@@</h2>
+<p>@@t:cc@@</p>
+<p class="note">@@t:independent@@</p>
+<!--archive-link-->
+<div class="credit">Taza Research · <a href="@@url@@">@@t:title@@</a><br>Source: MeteoSwiss · SwissMetNet · LUZ + PIL · 2016–2026 · <a href="@@cc@@">CC BY 4.0</a></div>
+<p class="note">@@t:reading@@ · <a href="https://taza.ae/research/press/sources/access.json">@@t:open@@</a> · <a href="https://taza.ae/terms/#research-feeds">@@t:terms@@</a></p>
+<p lang="en" class="note">For approved automatic downloads, identify your publication and a contact in the User-Agent header.</p></div>
+<div><h3>@@t:ref@@</h3><ul>@@references@@</ul></div>
+</div></section>
+<section class="breath"><h3>@@t:more@@</h3>
+<a href="https://taza.ae/research/satellite/munich-summer-nights/">@@t:munich@@</a> <small>· @@t:english@@</small></section>
+</article></main>
+<footer class="flex"><a href="https://taza.ae/research/">Taza Research</a><a href="#top">@@t:atTop@@ ↑</a></footer>
+<script>const translations=@@words@@, series=@@rows@@, points=@@points@@;
+@@script@@</script>
+</body></html>

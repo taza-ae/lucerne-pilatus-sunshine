@@ -1,0 +1,3 @@
+station_abbr,station_name,station_canton,station_wigos_id,station_dataowner,station_height_masl,station_coordinates_wgs84_lat,station_coordinates_wgs84_lon,station_exposition_en,station_url_en
+LUZ,Luzern,LU,0-20000-0-06650,MeteoSchweiz,454.0,47.036439,8.301022,plain,https://www.meteoswiss.admin.ch/services-and-publications/applications/measurement-values-and-measuring-networks.html#param=messnetz-automatisch&station=LUZ
+PIL,Pilatus,OW,0-20000-0-06659,MeteoSchweiz,2105.0,46.978869,8.252256,crest,https://www.meteoswiss.admin.ch/services-and-publications/applications/measurement-values-and-measuring-networks.html#param=messnetz-automatisch&station=PIL

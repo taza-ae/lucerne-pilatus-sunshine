@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="de" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="t desc" font-family="Helvetica Neue,Arial,sans-serif">
+<title id="t">Sechs Dezembertage, zwei Wetterstationen</title><desc id="desc">Vom 25. bis 30. Dezember 2025 wurden auf dem Pilatus 44 Stunden und 44 Minuten Sonnenschein gemessen, in Luzern null Minuten.</desc>
+<rect width="1200" height="1200" fill="white"/>
+<svg class="taza-mast" lang="de" xmlns="http://www.w3.org/2000/svg" width="1200" height="81" viewBox="0 0 1200 81" style="display:block;direction:ltr" role="img" aria-label="taza.ae · Taza Research · Schweiz  ·  Zehn Winter  ·  2016–2026 · SONNENSCHEIN">
+ <rect width="1200" height="81" fill="#0E2A33"/><svg x="36" y="9" width="63" height="63" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#0E2A33"/><g transform="translate(28.00 25.84) scale(0.72)"><g fill="none" stroke="#E4572E" stroke-width="19" stroke-linecap="round"><path d="M68 116C58 146 28 142 25 164C23 181 45 184 45 169"/><path d="M88 126C87 152 64 160 66 179C68 192 85 189 82 178"/><path d="M132 116C142 146 172 142 175 164C177 181 155 184 155 169"/><path d="M112 126C113 152 136 160 134 179C132 192 115 189 118 178"/></g><circle cx="100" cy="80" r="56" fill="#E4572E"/><path d="M45 60Q100 40 155 60L158 80Q100 61 42 80Z" fill="#FFFFFF"/><ellipse cx="79" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><ellipse cx="121" cy="101" rx="12" ry="12.5" fill="#FFF3E6"/><rect x="71" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><rect x="113" y="98" width="16" height="7" rx="3.5" fill="#0E2A33"/><path d="M89 120Q100 128 111 120" fill="none" stroke="#0E2A33" stroke-width="4" stroke-linecap="round"/></g></svg>
+ <text data-mast="logo" x="105" y="53" letter-spacing="-1.5" style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:43px;font-weight:750;fill:#FFF">taza.<tspan style="fill:#E4572E">ae</tspan></text>
+ <path d="M267 16V65" stroke="#446169" stroke-width="1.5"/>
+ <g text-anchor="start" direction="ltr">
+ <text data-mast="title" x="293" y="36"  style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:26px;font-weight:650;fill:#FFF">Taza Research</text>
+ <text data-mast="detail" x="293" y="63"  style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:21px;font-weight:450;fill:#B8D9D5">Schweiz  ·  Zehn Winter  ·  2016–2026</text></g>
+ <text data-mast="label" x="1150" y="49" text-anchor="end" letter-spacing="1.8" style="font-family:&quot;Helvetica Neue&quot;,Arial,sans-serif;font-size:21px;font-weight:650;fill:#F2F6F4">SONNENSCHEIN</text></svg>
+
+<text x="48" y="143" font-size="47" font-weight="750" fill="#0E2A33" text-anchor="start" letter-spacing="-1.5">Sechs Dezembertage, zwei Wetterstationen</text>
+<text x="49" y="185" font-size="23" font-weight="530" fill="#46616B" text-anchor="start" letter-spacing="0">Sonnenschein vom 25. bis 30. Dezember 2025 an zwei Stationen, die 7,4 km auseinanderliegen</text>
+<rect x="48.000" y="211.000" width="542.000" height="116.000" fill="#EDF4F2" rx="14"/>
+<text x="70" y="265" font-size="28" font-weight="720" fill="#0E2A33" text-anchor="start" letter-spacing="0">Luzern</text>
+<text x="70" y="302" font-size="22" font-weight="520" fill="#46616B" text-anchor="start" letter-spacing="0">454 m</text>
+<text x="567" y="287" font-size="50" font-weight="750" fill="#00776F" text-anchor="end" letter-spacing="-1.35">0 min</text>
+<rect x="610.000" y="211.000" width="542.000" height="116.000" fill="#FFF1D5" rx="14"/>
+<text x="632" y="265" font-size="28" font-weight="720" fill="#0E2A33" text-anchor="start" letter-spacing="0">Pilatus</text>
+<text x="632" y="302" font-size="22" font-weight="520" fill="#46616B" text-anchor="start" letter-spacing="0">2 105 m</text>
+<text x="1129" y="287" font-size="50" font-weight="750" fill="#BF471B" text-anchor="end" letter-spacing="-1.35">44 h 44 min</text>
+<text x="48" y="383" font-size="30" font-weight="700" fill="#0E2A33" text-anchor="start" letter-spacing="-0.6">Sonnenschein in Minuten pro Tag</text>
+<rect x="818.000" y="364.000" width="20.000" height="20.000" fill="#00776F" rx="3"/>
+<text x="848" y="383" font-size="23" font-weight="650" fill="#00776F" text-anchor="start" letter-spacing="0">Luzern</text>
+<rect x="990.000" y="364.000" width="20.000" height="20.000" fill="#BF471B" rx="3"/>
+<text x="1020" y="383" font-size="23" font-weight="650" fill="#BF471B" text-anchor="start" letter-spacing="0">Pilatus</text>
+<rect x="450.000" y="410.000" width="598.000" height="281.000" fill="#FFFAEE" rx="10"/>
+<rect x="49.000" y="637.000" width="1100.000" height="1.000" fill="#CADBD9" rx="0"/>
+<circle cx="78.000" cy="636.000" r="4.5" fill="#00776F" stroke="none" stroke-width="0"/>
+<text x="78" y="625.0" font-size="19.5" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="-0.4">0</text>
+<rect x="106.000" y="489.000" width="28.000" height="148.000" fill="#BF471B" rx="3"/>
+<text x="120" y="477.0" font-size="19.5" font-weight="700" fill="#BF471B" text-anchor="middle" letter-spacing="-0.4">370</text>
+<text x="99" y="674" font-size="23" font-weight="540" fill="#0E2A33" text-anchor="middle" letter-spacing="0">21</text>
+<circle cx="178.000" cy="636.000" r="4.5" fill="#00776F" stroke="none" stroke-width="0"/>
+<text x="178" y="625.0" font-size="19.5" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="-0.4">0</text>
+<rect x="206.000" y="567.800" width="28.000" height="69.200" fill="#BF471B" rx="3"/>
+<text x="220" y="555.8" font-size="19.5" font-weight="700" fill="#BF471B" text-anchor="middle" letter-spacing="-0.4">173</text>
+<text x="199" y="674" font-size="23" font-weight="540" fill="#0E2A33" text-anchor="middle" letter-spacing="0">22</text>
+<circle cx="278.000" cy="636.000" r="4.5" fill="#00776F" stroke="none" stroke-width="0"/>
+<text x="278" y="625.0" font-size="19.5" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="-0.4">0</text>
+<circle cx="320.000" cy="636.000" r="4.5" fill="#BF471B" stroke="none" stroke-width="0"/>
+<text x="320" y="625.0" font-size="19.5" font-weight="700" fill="#BF471B" text-anchor="middle" letter-spacing="-0.4">0</text>
+<text x="299" y="674" font-size="23" font-weight="540" fill="#0E2A33" text-anchor="middle" letter-spacing="0">23</text>
+<circle cx="378.000" cy="636.000" r="4.5" fill="#00776F" stroke="none" stroke-width="0"/>
+<text x="378" y="625.0" font-size="19.5" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="-0.4">0</text>
+<circle cx="420.000" cy="636.000" r="4.5" fill="#BF471B" stroke="none" stroke-width="0"/>
+<text x="420" y="625.0" font-size="19.5" font-weight="700" fill="#BF471B" text-anchor="middle" letter-spacing="-0.4">0</text>
+<text x="399" y="674" font-size="23" font-weight="540" fill="#0E2A33" text-anchor="middle" letter-spacing="0">24</text>
+<circle cx="478.000" cy="636.000" r="4.5" fill="#00776F" stroke="none" stroke-width="0"/>
+<text x="478" y="625.0" font-size="19.5" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="-0.4">0</text>
+<rect x="506.000" y="461.000" width="28.000" height="176.000" fill="#BF471B" rx="3"/>
+<text x="520" y="449.0" font-size="19.5" font-weight="700" fill="#BF471B" text-anchor="middle" letter-spacing="-0.4">440</text>
+<text x="499" y="674" font-size="23" font-weight="690" fill="#0E2A33" text-anchor="middle" letter-spacing="0">25</text>
+<circle cx="578.000" cy="636.000" r="4.5" fill="#00776F" stroke="none" stroke-width="0"/>
+<text x="578" y="625.0" font-size="19.5" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="-0.4">0</text>
+<rect x="606.000" y="457.800" width="28.000" height="179.200" fill="#BF471B" rx="3"/>
+<text x="620" y="445.79999999999995" font-size="19.5" font-weight="700" fill="#BF471B" text-anchor="middle" letter-spacing="-0.4">448</text>
+<text x="599" y="674" font-size="23" font-weight="690" fill="#0E2A33" text-anchor="middle" letter-spacing="0">26</text>
+<circle cx="678.000" cy="636.000" r="4.5" fill="#00776F" stroke="none" stroke-width="0"/>
+<text x="678" y="625.0" font-size="19.5" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="-0.4">0</text>
+<rect x="706.000" y="457.800" width="28.000" height="179.200" fill="#BF471B" rx="3"/>
+<text x="720" y="445.79999999999995" font-size="19.5" font-weight="700" fill="#BF471B" text-anchor="middle" letter-spacing="-0.4">448</text>
+<text x="699" y="674" font-size="23" font-weight="690" fill="#0E2A33" text-anchor="middle" letter-spacing="0">27</text>
+<circle cx="778.000" cy="636.000" r="4.5" fill="#00776F" stroke="none" stroke-width="0"/>
+<text x="778" y="625.0" font-size="19.5" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="-0.4">0</text>
+<rect x="806.000" y="457.800" width="28.000" height="179.200" fill="#BF471B" rx="3"/>
+<text x="820" y="445.79999999999995" font-size="19.5" font-weight="700" fill="#BF471B" text-anchor="middle" letter-spacing="-0.4">448</text>
+<text x="799" y="674" font-size="23" font-weight="690" fill="#0E2A33" text-anchor="middle" letter-spacing="0">28</text>
+<circle cx="878.000" cy="636.000" r="4.5" fill="#00776F" stroke="none" stroke-width="0"/>
+<text x="878" y="625.0" font-size="19.5" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="-0.4">0</text>
+<rect x="906.000" y="457.000" width="28.000" height="180.000" fill="#BF471B" rx="3"/>
+<text x="920" y="445.0" font-size="19.5" font-weight="700" fill="#BF471B" text-anchor="middle" letter-spacing="-0.4">450</text>
+<text x="899" y="674" font-size="23" font-weight="690" fill="#0E2A33" text-anchor="middle" letter-spacing="0">29</text>
+<circle cx="978.000" cy="636.000" r="4.5" fill="#00776F" stroke="none" stroke-width="0"/>
+<text x="978" y="625.0" font-size="19.5" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="-0.4">0</text>
+<rect x="1006.000" y="457.000" width="28.000" height="180.000" fill="#BF471B" rx="3"/>
+<text x="1020" y="445.0" font-size="19.5" font-weight="700" fill="#BF471B" text-anchor="middle" letter-spacing="-0.4">450</text>
+<text x="999" y="674" font-size="23" font-weight="690" fill="#0E2A33" text-anchor="middle" letter-spacing="0">30</text>
+<rect x="1064.000" y="486.600" width="28.000" height="150.400" fill="#00776F" rx="3"/>
+<text x="1078" y="474.6" font-size="19.5" font-weight="700" fill="#00776F" text-anchor="middle" letter-spacing="-0.4">376</text>
+<rect x="1106.000" y="457.000" width="28.000" height="180.000" fill="#BF471B" rx="3"/>
+<text x="1120" y="445.0" font-size="19.5" font-weight="700" fill="#BF471B" text-anchor="middle" letter-spacing="-0.4">450</text>
+<text x="1099" y="674" font-size="23" font-weight="540" fill="#0E2A33" text-anchor="middle" letter-spacing="0">31</text>
+<text x="1148" y="721" font-size="19" font-weight="560" fill="#46616B" text-anchor="end" letter-spacing="0">Dezember 2025</text>
+<text x="48" y="778" font-size="28" font-weight="710" fill="#0E2A33" text-anchor="start" letter-spacing="-0.65">Wie viel Sonne gab es auf dem Pilatus, wenn Luzern null Minuten meldete?</text>
+<text x="49" y="817" font-size="21" font-weight="500" fill="#46616B" text-anchor="start" letter-spacing="0">An 327 von 902 Wintertagen verzeichnete die Station Luzern null Minuten Sonnenschein.</text>
+<rect x="49.000" y="846.000" width="503.505" height="114.000" fill="#0E2A33" rx="5"/>
+<text x="301.7522935779816" y="889" font-size="21" font-weight="570" fill="white" text-anchor="middle" letter-spacing="0">0 min</text>
+<text x="301.7522935779816" y="936" font-size="31" font-weight="700" fill="white" text-anchor="middle" letter-spacing="-0.7">150 Tage</text>
+<rect x="554.505" y="846.000" width="196.832" height="114.000" fill="#75BDB2" rx="5"/>
+<text x="653.920489296636" y="889" font-size="21" font-weight="570" fill="#0E2A33" text-anchor="middle" letter-spacing="0">1 bis 359 min</text>
+<text x="653.920489296636" y="936" font-size="31" font-weight="700" fill="#0E2A33" text-anchor="middle" letter-spacing="-0.7">59 Tage</text>
+<rect x="753.336" y="846.000" width="395.664" height="114.000" fill="#FCB741" rx="5"/>
+<text x="952.1681957186543" y="889" font-size="21" font-weight="570" fill="#0E2A33" text-anchor="middle" letter-spacing="0">Mindestens 6 h</text>
+<text x="952.1681957186543" y="936" font-size="31" font-weight="700" fill="#0E2A33" text-anchor="middle" letter-spacing="-0.7">118 Tage</text>
+<text x="49" y="1009" font-size="19" font-weight="560" fill="#0E2A33" text-anchor="start" letter-spacing="0">Zehn Winter von 2016/17 bis 2025/26, jeweils Dezember bis Februar. Die Tagesgrenze von sechs Stunden ist frei gewählt.</text>
+<text x="49" y="1043" font-size="20" font-weight="510" fill="#46616B" text-anchor="start" letter-spacing="0">Null Minuten Sonnenschein bedeuten weder Dunkelheit noch einen Nachweis von Nebel.</text>
+<rect x="48.000" y="1070.000" width="1104.000" height="1.000" fill="#CADBD9" rx="0"/>
+<text x="49" y="1116" font-size="23" font-weight="660" fill="#0E2A33" text-anchor="start" letter-spacing="0">Taza Research  ·  taza.ae/research/satellite/lucerne-pilatus-sunshine/</text>
+<text x="49" y="1160" font-size="20" font-weight="540" fill="#46616B" text-anchor="start" letter-spacing="0">Quelle: MeteoSchweiz  ·  SwissMetNet LUZ + PIL  ·  2016–2026  ·  CC BY 4.0</text>
+</svg>

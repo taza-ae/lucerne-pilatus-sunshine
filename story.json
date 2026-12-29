@@ -1,0 +1,68 @@
+{
+  "id": "lucerne-pilatus-sunshine",
+  "category": "Satellite lab",
+  "title": "Six days of sunshine on Pilatus, zero minutes in Lucerne",
+  "dek": "From 25 to 30 December 2025, the Pilatus weather station logged 44 hours and 44 minutes of sunshine. Just 7.4 km away, the Lucerne station recorded zero minutes. We compared 902 winter dates to see how often the two stations diverged.",
+  "period": "Winters 2016/17 to 2025/26",
+  "stat": "44 h 44 min",
+  "unit": "sunshine on Pilatus while Lucerne recorded zero minutes, 25–30 December 2025",
+  "question": "What did zero in Lucerne mean for Pilatus?",
+  "alt": "The stations logged 44 hours 44 minutes on Pilatus and zero in Lucerne from 25 to 30 December 2025. On 118 of the 327 dates when Lucerne recorded zero minutes, Pilatus recorded at least six hours.",
+  "caption": "Both daily series come from ground instruments operated by MeteoSwiss. The six highlighted dates show daily totals. The records do not say whether those minutes were consecutive.",
+  "sections": [
+    {
+      "title": "21–31 December 2025",
+      "paragraphs": [
+        "On Christmas Eve both instruments recorded zero. On Christmas Day the Pilatus total rose to 440 minutes. The reading in Lucerne stayed at zero through 30 December. On 31 December, Lucerne recorded 376 minutes and Pilatus 450. The gap had narrowed to 74 minutes.",
+        "We looked for days with zero recorded minutes at Lucerne and at least six hours on Pilatus. Those six dates were the longest consecutive run across ten winters. We chose the threshold of six hours and identified this example after examining the full series."
+      ]
+    },
+    {
+      "title": "What did zero in Lucerne mean for Pilatus?",
+      "paragraphs": [
+        "Of 327 dates with zero minutes in Lucerne, 150 also had zero on Pilatus. Another 118 had at least six hours on the mountain. Just 59 lay between those extremes. A single average hides that split.",
+        "Reversing the question changes the result. Pilatus logged zero on 200 dates. On those dates the highest Lucerne reading was 165 minutes. Across all 902 dates, Lucerne had more sunshine on 199, Pilatus on 547 and the totals matched on 156.",
+        "Keep the 327 dates in Lucerne fixed. A cutoff of four hours on Pilatus gives 136 dates. At six hours the count is 118, at eight it is 29. For a test that accounts for changing day length, 115 of the 327 dates reached at least 80% of the daily maximum reported for Pilatus."
+      ]
+    },
+    {
+      "title": "Why we counted minutes",
+      "paragraphs": [
+        "MeteoSwiss also reports sunshine as a whole percentage of the possible daily total. That field read 0% on 14 Lucerne dates and 16 Pilatus dates with one or two minutes of sunshine. We used the minute field to identify zero days. Zero recorded sunshine still allows daylight and diffuse light."
+      ]
+    }
+  ],
+  "method": "We paired published daily values for Luzern (LUZ) and Pilatus (PIL) for every December, January and February from winter 2016/17 through 2025/26. This includes two leap days. All 902 dates have both minute and percentage fields for both stations. We matched the UTC date labels in the daily SwissMetNet files. The field sre000d0 gives minutes of sunshine and sremaxdv gives the reported whole percentage of the possible daily total. We kept the published daily values without reconstructing them from shorter intervals. Empty fields would be missing. Thresholds include equality.",
+  "limits": "These are two points at very different elevations. Sunshine duration alone cannot tell us whether fog, low cloud, terrain or another factor accounted for the difference. These observations describe past dates. They cannot predict conditions for a trip, establish a trend or describe every part of Lucerne.",
+  "credit": "Taza Research. Source: MeteoSwiss · SwissMetNet, 2016–2026 · CC BY 4.0. The surface map and profile have separate Copernicus WorldDEM-30 terms.",
+  "sources": [
+    {
+      "name": "SwissMetNet · MeteoSwiss",
+      "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.meteoschweiz.ogd-smn"
+    },
+    {
+      "name": "Copernicus DEM GLO-30",
+      "url": "https://doi.org/10.5270/ESA-c5d3d65"
+    },
+    {
+      "name": "Station coordinates",
+      "url": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ogd-smn_meta_stations.csv"
+    },
+    {
+      "name": "Parameter definitions",
+      "url": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ogd-smn_meta_parameters.csv"
+    },
+    {
+      "name": "MeteoSwiss terms",
+      "url": "https://opendatadocs.meteoswiss.ch/general/terms-of-use"
+    },
+    {
+      "name": "Copernicus DEM · Registry of Open Data on AWS · 29 Dec 2026",
+      "url": "https://registry.opendata.aws/copernicus-dem/"
+    },
+    {
+      "name": "Copernicus WorldDEM-30 · Article 6",
+      "url": "https://dataspace.copernicus.eu/sites/default/files/media/files/2025-06/copernicus_contributing_mission_data_access_v2_cop_dem_licenses.pdf#page=23"
+    }
+  ]
+}

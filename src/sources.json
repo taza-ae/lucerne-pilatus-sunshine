@@ -1,0 +1,30 @@
+{
+  "station_metadata": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ogd-smn_meta_stations.csv",
+  "parameter_metadata": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ogd-smn_meta_parameters.csv",
+  "daily_files": [
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/luz/ogd-smn_luz_d_historical.csv",
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/luz/ogd-smn_luz_d_recent.csv",
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/pil/ogd-smn_pil_d_historical.csv",
+    "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/pil/ogd-smn_pil_d_recent.csv"
+  ],
+  "measurements_sha256": "821f9f6749d29d3d874d4b6640dcfe07832f19a01d3983b47a5efb05d8ed31fa",
+  "surface_windows": [
+    {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N47_00_E008_00_DEM/Copernicus_DSM_COG_10_N47_00_E008_00_DEM.tif",
+      "column": 640,
+      "row": 3315,
+      "width": 720,
+      "height": 285,
+      "sha256_little_endian_float32": "3793c1fe7ab057fc0e367167180df9c0badd088aa96d8ce505df561e7eaf1260"
+    },
+    {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N46_00_E008_00_DEM/Copernicus_DSM_COG_10_N46_00_E008_00_DEM.tif",
+      "column": 640,
+      "row": 0,
+      "width": 720,
+      "height": 195,
+      "sha256_little_endian_float32": "1647f082f7475d9eb840eb5888423923b5f9f2ba65a5574c7d59163d223358e3"
+    }
+  ],
+  "sha256_little_endian_float32": "320959f973b35bde01d66e6be43103671234c49c2b2ae4aa0c0e0d1085e162bd"
+}

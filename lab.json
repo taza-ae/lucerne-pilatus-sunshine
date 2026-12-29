@@ -1,0 +1,22 @@
+[
+  "lucerne-pilatus-sunshine",
+  null,
+  "Six days of sunshine on Pilatus, zero minutes in Lucerne",
+  "From 25 to 30 December 2025, the Pilatus weather station logged 44 hours and 44 minutes of sunshine. Just 7.4 km away, the Lucerne station recorded zero minutes. We compared 902 winter dates to see how often the two stations diverged.",
+  "main.png",
+  "The stations logged 44 hours 44 minutes on Pilatus and zero in Lucerne from 25 to 30 December 2025. On 118 of the 327 dates when Lucerne recorded zero minutes, Pilatus recorded at least six hours.",
+  "Taza Research. Source: MeteoSwiss · SwissMetNet, 2016–2026 · CC BY 4.0. The surface map and profile have separate Copernicus WorldDEM-30 terms.",
+  "https://data.geo.admin.ch/api/stac/v1/collections/ch.meteoschweiz.ogd-smn",
+  [
+    [
+      "days.csv",
+      902,
+      "Sunshine duration at two Swiss stations"
+    ],
+    [
+      "winters.csv",
+      10,
+      "Paired days and totals by winter"
+    ]
+  ]
+]

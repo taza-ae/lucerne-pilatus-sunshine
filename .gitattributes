@@ -1,0 +1,4 @@
+src/** -text
+*.png binary
+*.zlib binary
+*.csv -text
