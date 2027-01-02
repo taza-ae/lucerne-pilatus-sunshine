@@ -110,7 +110,7 @@ The six-day command gives 2,684 minutes on Pilatus. Use `--format eligible` to k
 
 ## Citation and reuse
 
-Taza Research (2026). *Daily winter sunshine at Lucerne and Pilatus, Switzerland, 2016/17 to 2025/26*. Version 1.0.0. [Study and visualisations](https://taza.ae/research/satellite/lucerne-pilatus-sunshine/) · [Citation file](CITATION.cff)
+[Taza Research (taza.ae)](https://taza.ae/) (2026). *Daily winter sunshine at Lucerne and Pilatus, Switzerland, 2016/17 to 2025/26*. Version 1.0.0. [Study and visualisations](https://taza.ae/research/satellite/lucerne-pilatus-sunshine/) · [Citation file](CITATION.cff)
 
 **Source: MeteoSwiss** · SwissMetNet LUZ and PIL. The station data, analysis and sunshine charts are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please retain the source, credit Taza Research for the analysis and indicate changes. Code is under MIT.
 
